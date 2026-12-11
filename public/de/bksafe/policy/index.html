@@ -233,13 +233,12 @@
                 </div>
 
                 <h2 id="collect" data-i18n="pol_h_collect">Was die Android-Version erfasst</h2>
-                <p data-i18n="pol_collect_1">Die Android-Version erfasst einige Daten, um den Dienst zu betreiben und Bedrohungen zu erkennen:</p>
+                <p data-i18n="pol_collect_1">Die Android-Version scannt auf dem Gerät, ohne Werbung, Analysewerkzeuge oder Absturzberichte. Sie sendet Daten nur in diesen Fällen:</p>
                 <ul>
-                    <li data-i18n="pol_collect_l1">E-Mail-Adresse und Nutzungsdaten</li>
-                    <li data-i18n="pol_collect_l2">Geräteinformationen: Modell, Betriebssystemversion, Hardwarekennungen, IMEI, Android ID</li>
-                    <li data-i18n="pol_collect_l3">Wie oft und wie lange die App genutzt wird und welche Aktionen ausgeführt werden</li>
-                    <li data-i18n="pol_collect_l4">Absturzprotokolle und Leistungskennzahlen</li>
-                    <li data-i18n="pol_collect_l5">Paketnamen der gescannten Apps, zur Erkennung von Bedrohungen</li>
+                    <li data-i18n="pol_collect_l1">E-Mail-Bestätigung (freiwillig): Ihre E-Mail-Adresse, eine zufällige Geräte-ID und der Name des Betriebssystems</li>
+                    <li data-i18n="pol_collect_l2">Neue Malware-Muster, nach der E-Mail-Bestätigung: Ihr Lizenzcode</li>
+                    <li data-i18n="pol_collect_l3">Netzwerk- und WLAN-Tests: Testdaten an Cloudflare und Google</li>
+                    <li data-i18n="pol_collect_l4">Sicherer Browser: die von Ihnen geöffneten Seiten und an Google gesendete Suchbegriffe</li>
                     <li data-i18n="pol_collect_l6">Proben zur Analyse: nur wenn Sie eine verdächtige App öffnen, die Schaltfläche zum Senden einer Probe antippen und dem Versand zustimmen, sendet BKSafe die APK-Datei dieser App, Paketname, Version, Hash, Verdachtsgründe und Ihren Lizenzcode an das BKSafe-Analyselabor</li>
                 </ul>
                 <p data-i18n="pol_collect_2"><strong>Wir erfassen keine persönlichen Dateien</strong> - Fotos, Videos, Kontakte, Nachrichten -, es sei denn, Sie gewähren ausdrücklich Zugriff für eine bestimmte Funktion.</p>
@@ -263,8 +262,8 @@
                                 <td data-i18n="pol_perm_usage_w">Um Apps zu erkennen, die sich im Hintergrund ungewöhnlich verhalten.</td>
                             </tr>
                             <tr>
-                                <td><code>VPNService</code></td>
-                                <td data-i18n="pol_perm_vpn_w">Um den Netzwerkverkehr auf dem Gerät selbst zu überwachen. Es handelt sich um eine lokale Verbindung auf dem Gerät - kein Datenverkehr wird über unsere Server geleitet.</td>
+                                <td><code>QUERY_ALL_PACKAGES</code></td>
+                                <td data-i18n="pol_perm_apps_w">Um installierte Apps auf Malware zu prüfen. Die Liste verlässt das Gerät nie.</td>
                             </tr>
                         </tbody>
                     </table>
@@ -283,7 +282,7 @@
                 <h2 id="share" data-i18n="pol_h_share">Weitergabe von Daten</h2>
                 <p data-i18n="pol_share_1"><strong>Wir verpflichten uns, Nutzerdaten weder zu verkaufen noch an Dritte weiterzugeben.</strong> Es gibt drei Ausnahmen, die wir hier nennen, statt sie zu verstecken:</p>
                 <ul>
-                    <li data-i18n="pol_share_l1">Dienstleister, die wir für den Betrieb des Dienstes beauftragen (zum Beispiel für Analysen), und nur in dem Mindestumfang, den ihre Tätigkeit erfordert</li>
+                    <li data-i18n="pol_share_l1">Dienstleister, die wir für den Betrieb des Dienstes beauftragen, und nur in dem Mindestumfang, den ihre Tätigkeit erfordert</li>
                     <li data-i18n="pol_share_l2">Behörden, wenn das Gesetz es verlangt</li>
                     <li data-i18n="pol_share_l3">Ein Erwerber im Fall einer künftigen Fusion oder Geschäftsübertragung</li>
                 </ul>

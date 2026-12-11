@@ -233,13 +233,12 @@
                 </div>
 
                 <h2 id="collect" data-i18n="pol_h_collect">Ce que collecte la version Android</h2>
-                <p data-i18n="pol_collect_1">La version Android collecte certaines données afin de faire fonctionner le service et de détecter les menaces :</p>
+                <p data-i18n="pol_collect_1">La version Android analyse sur le téléphone, sans publicité, outil d'analyse d'usage ni rapport de plantage. Elle n'envoie des données que dans les cas suivants :</p>
                 <ul>
-                    <li data-i18n="pol_collect_l1">Adresse e-mail et données d'utilisation</li>
-                    <li data-i18n="pol_collect_l2">Informations sur l'appareil : modèle, version du système, identifiants matériels, IMEI, Android ID</li>
-                    <li data-i18n="pol_collect_l3">La fréquence et la durée d'utilisation de l'application, et les actions effectuées</li>
-                    <li data-i18n="pol_collect_l4">Journaux de plantage et indicateurs de performance</li>
-                    <li data-i18n="pol_collect_l5">Noms de paquets des applications analysées, pour la détection des menaces</li>
+                    <li data-i18n="pol_collect_l1">Vérification de l'e-mail (facultative) : votre adresse e-mail, un identifiant d'appareil aléatoire et le nom du système d'exploitation</li>
+                    <li data-i18n="pol_collect_l2">Nouveaux échantillons de malwares, après vérification de l'e-mail : votre code de licence</li>
+                    <li data-i18n="pol_collect_l3">Tests du réseau et du Wi-Fi : données de test envoyées à Cloudflare et Google</li>
+                    <li data-i18n="pol_collect_l4">Navigateur sécurisé : les pages que vous ouvrez et les recherches envoyées à Google</li>
                     <li data-i18n="pol_collect_l6">Échantillons pour analyse : uniquement lorsque vous ouvrez une application suspecte, appuyez sur « Envoyer pour analyse » puis sur « Accepter et envoyer », BKSafe envoie au laboratoire d'analyse BKSafe le fichier APK de cette application, le nom du paquet, la version, l'empreinte, les raisons du soupçon et votre code de licence</li>
                 </ul>
                 <p data-i18n="pol_collect_2"><strong>Nous ne collectons pas vos fichiers personnels</strong> - photos, vidéos, contacts, messages - sauf si vous en autorisez explicitement l'accès pour une fonction précise.</p>
@@ -263,8 +262,8 @@
                                 <td data-i18n="pol_perm_usage_w">Repérer les applications au comportement inhabituel en arrière-plan.</td>
                             </tr>
                             <tr>
-                                <td><code>VPNService</code></td>
-                                <td data-i18n="pol_perm_vpn_w">Surveiller le trafic réseau sur l'appareil lui-même. Il s'agit d'une connexion locale, sur l'appareil - aucun trafic ne transite par nos serveurs.</td>
+                                <td><code>QUERY_ALL_PACKAGES</code></td>
+                                <td data-i18n="pol_perm_apps_w">Rechercher des malwares parmi les applications installées. Cette liste ne quitte jamais le téléphone.</td>
                             </tr>
                         </tbody>
                     </table>
@@ -283,7 +282,7 @@
                 <h2 id="share" data-i18n="pol_h_share">Partage des données</h2>
                 <p data-i18n="pol_share_1"><strong>Nous nous engageons à ne pas vendre ni partager les données des utilisateurs avec des tiers.</strong> Il existe trois exceptions, que nous indiquons ici plutôt que de les dissimuler :</p>
                 <ul>
-                    <li data-i18n="pol_share_l1">Les prestataires que nous mandatons pour faire fonctionner le service (par exemple pour l'analyse d'usage), et uniquement dans la mesure minimale requise par leur mission</li>
+                    <li data-i18n="pol_share_l1">Les prestataires que nous mandatons pour faire fonctionner le service, et uniquement dans la mesure minimale requise par leur mission</li>
                     <li data-i18n="pol_share_l2">Les autorités, lorsque la loi l'exige</li>
                     <li data-i18n="pol_share_l3">Un acquéreur, en cas de future fusion ou de cession d'activité</li>
                 </ul>

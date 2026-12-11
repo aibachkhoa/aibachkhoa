@@ -233,13 +233,12 @@
                 </div>
 
                 <h2 id="collect" data-i18n="pol_h_collect">Android 版收集哪些数据</h2>
-                <p data-i18n="pol_collect_1">为运行服务和检测威胁，Android 版会收集部分数据：</p>
+                <p data-i18n="pol_collect_1">Android 版在手机上进行扫描，没有广告、分析工具或崩溃报告。它仅在以下情况下向外发送数据：</p>
                 <ul>
-                    <li data-i18n="pol_collect_l1">电子邮件地址和使用数据</li>
-                    <li data-i18n="pol_collect_l2">设备信息：型号、系统版本、硬件标识符、IMEI、Android ID</li>
-                    <li data-i18n="pol_collect_l3">应用的使用频率和时长，以及执行了哪些操作</li>
-                    <li data-i18n="pol_collect_l4">崩溃日志和性能指标</li>
-                    <li data-i18n="pol_collect_l5">被扫描应用的包名，用于威胁检测</li>
+                    <li data-i18n="pol_collect_l1">邮箱验证（可选）：您的邮箱地址、随机设备 ID 和操作系统名称</li>
+                    <li data-i18n="pol_collect_l2">验证邮箱后获取新的恶意软件样本：您的许可证代码</li>
+                    <li data-i18n="pol_collect_l3">网络和 Wi-Fi 测试：发送给 Cloudflare 和 Google 的测试数据</li>
+                    <li data-i18n="pol_collect_l4">安全浏览器：您打开的网页，以及发送给 Google 的搜索词</li>
                     <li data-i18n="pol_collect_l6">分析样本：只有当您打开某个可疑应用，点按“发送样本分析”，再点按“同意并发送”时，BKSafe 才会将该应用的 APK 文件、包名、版本、哈希值、可疑原因和您的许可证代码发送至 BKSafe 分析实验室</li>
                 </ul>
                 <p data-i18n="pol_collect_2"><strong>我们不收集你的个人文件</strong>--照片、视频、联系人、消息--除非你为某项特定功能明确授予访问权限。</p>
@@ -263,8 +262,8 @@
                                 <td data-i18n="pol_perm_usage_w">发现在后台行为异常的应用。</td>
                             </tr>
                             <tr>
-                                <td><code>VPNService</code></td>
-                                <td data-i18n="pol_perm_vpn_w">在设备本身上监控网络流量。这是本地的设备内连接--不会有任何流量经过我们的服务器。</td>
+                                <td><code>QUERY_ALL_PACKAGES</code></td>
+                                <td data-i18n="pol_perm_apps_w">在已安装的应用中查找恶意软件。该列表不会离开手机。</td>
                             </tr>
                         </tbody>
                     </table>
@@ -283,7 +282,7 @@
                 <h2 id="share" data-i18n="pol_h_share">数据共享</h2>
                 <p data-i18n="pol_share_1"><strong>我们承诺不出售用户数据，也不与第三方共享用户数据。</strong>例外情况有三种，我们在此明确列出，而不是藏在角落里：</p>
                 <ul>
-                    <li data-i18n="pol_share_l1">我们委托来运营服务的服务提供商（例如分析服务），且仅限其工作所需的最低限度</li>
+                    <li data-i18n="pol_share_l1">我们委托来运营服务的服务提供商，且仅限其工作所需的最低限度</li>
                     <li data-i18n="pol_share_l2">法律要求时的有关当局</li>
                     <li data-i18n="pol_share_l3">未来发生合并或业务转让时的收购方</li>
                 </ul>

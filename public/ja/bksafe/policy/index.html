@@ -233,13 +233,12 @@
                 </div>
 
                 <h2 id="collect" data-i18n="pol_h_collect">Android 版が収集する情報</h2>
-                <p data-i18n="pol_collect_1">Android 版は、サービスの運営と脅威の検出のために一部のデータを収集します：</p>
+                <p data-i18n="pol_collect_1">Android 版は端末上でスキャンを行い、広告、分析ツール、クラッシュ報告はありません。外部にデータを送信するのは次の場合に限られます：</p>
                 <ul>
-                    <li data-i18n="pol_collect_l1">メールアドレスと利用データ</li>
-                    <li data-i18n="pol_collect_l2">デバイス情報：機種、OS バージョン、ハードウェア識別子、IMEI、Android ID</li>
-                    <li data-i18n="pol_collect_l3">アプリの利用頻度と利用時間、実行された操作</li>
-                    <li data-i18n="pol_collect_l4">クラッシュログとパフォーマンス指標</li>
-                    <li data-i18n="pol_collect_l5">脅威検出のための、スキャンしたアプリのパッケージ名</li>
+                    <li data-i18n="pol_collect_l1">メールアドレスの確認（任意）：メールアドレス、ランダムな端末 ID、OS の名称</li>
+                    <li data-i18n="pol_collect_l2">メール確認後の新しいマルウェア検体情報の取得：ライセンスコード</li>
+                    <li data-i18n="pol_collect_l3">ネットワークと Wi-Fi のテスト：Cloudflare と Google に送信されるテストデータ</li>
+                    <li data-i18n="pol_collect_l4">セーフブラウザ：お客様が開いたページ、および Google に送信される検索語</li>
                     <li data-i18n="pol_collect_l6">解析用の検体：不審なアプリを開き、「解析用に検体を送る」に続けて「同意して送信」をタップした場合に限り、そのアプリの APK ファイル、パッケージ名、バージョン、ハッシュ値、疑いの理由、およびライセンスコードを BKSafe 解析ラボに送信します</li>
                 </ul>
                 <p data-i18n="pol_collect_2"><strong>写真、動画、連絡先、メッセージなどの個人ファイルは収集しません</strong>。ただし、特定の機能のためにあなたが明示的にアクセスを許可した場合を除きます。</p>
@@ -263,8 +262,8 @@
                                 <td data-i18n="pol_perm_usage_w">バックグラウンドで不審な動きをするアプリを察知するため。</td>
                             </tr>
                             <tr>
-                                <td><code>VPNService</code></td>
-                                <td data-i18n="pol_perm_vpn_w">デバイス上でネットワーク通信を監視するため。これはデバイス内で完結するローカル接続であり、通信が当社のサーバーを経由することはありません。</td>
+                                <td><code>QUERY_ALL_PACKAGES</code></td>
+                                <td data-i18n="pol_perm_apps_w">インストール済みアプリのマルウェアを調べるため。一覧が端末の外に出ることはありません。</td>
                             </tr>
                         </tbody>
                     </table>
@@ -283,7 +282,7 @@
                 <h2 id="share" data-i18n="pol_h_share">データの共有</h2>
                 <p data-i18n="pol_share_1"><strong>当社は、ユーザーデータを第三者に販売せず、共有もしないことを約束します。</strong>例外は 3 つあり、目立たない場所に埋もれさせず、ここに明記します：</p>
                 <ul>
-                    <li data-i18n="pol_share_l1">サービスの運営のために当社が委託するサービス提供者（例：分析）。その業務に必要な最小限の範囲に限ります</li>
+                    <li data-i18n="pol_share_l1">サービスの運営のために当社が委託するサービス提供者。その業務に必要な最小限の範囲に限ります</li>
                     <li data-i18n="pol_share_l2">法律で求められる場合の当局</li>
                     <li data-i18n="pol_share_l3">将来の合併または事業譲渡が行われた場合の譲受人</li>
                 </ul>
